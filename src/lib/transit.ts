@@ -8,17 +8,18 @@ export const lanes: { id: LaneId; label: string; color: string; members: string[
   { id: "react", label: "React", color: "#1565c0", members: ["React", "Next.js", "Redux", "TypeScript"] },
   { id: "vue", label: "Vue", color: "#138a4f", members: ["Vue", "Vue 3", "Pinia"] },
   { id: "angular", label: "Angular", color: "#d3262e", members: ["Angular"] },
-  { id: "services", label: "APIs", color: "#ef8a00", members: ["Node.js", "Python", "REST APIs", "Loopback"] },
+  { id: "services", label: "APIs", color: "#ef8a00", members: ["Node.js", "NestJS", "GraphQL", "Python", "REST APIs", "Loopback"] },
   { id: "data", label: "Data", color: "#7b4a22", members: ["PostgreSQL", "MongoDB"] },
-  { id: "ai", label: "AI", color: "#d4006f", members: ["OpenAI", "LangChain"] },
-  { id: "delivery", label: "Delivery", color: "#5b6570", members: ["AWS", "AWS EC2", "Terraform", "Ansible", "Nx", "NX", "Jest", "Nginx"] },
+  { id: "ai", label: "AI", color: "#d4006f", members: ["MCP", "Figma MCP", "OpenAI", "LangChain"] },
+  { id: "delivery", label: "Delivery", color: "#5b6570", members: ["AWS", "AWS EC2", "Terraform", "Ansible", "Nx", "Jest", "Nginx", "Playwright", "Splunk RUM"] },
 ];
 
 const outcomes = new Map(projects.filter(p => p.outcome).map(p => [p.company, p.outcome!]));
 
 const shortTitles: Record<string, string> = {
+  "Wrench MCP server & Figma integration": "Wrench MCP + Figma",
   "Survey authoring & shared UI foundations": "Survey authoring",
-  "Conversational Bot UI Framework": "Conversational bot UI",
+  "Conversational interfaces": "Conversational UI",
   "Financial Workflow Automation": "Retirement workflows",
   "Enterprise Dashboard Rebuild": "Banking dashboards",
   "Micro-Frontend Architecture": "Micro-frontends",
@@ -36,6 +37,7 @@ export type Project = {
   title: string;
   short: string;
   category: string;
+  featured?: boolean;
   company: string;
   description: string;
   highlights: string[];
@@ -50,6 +52,7 @@ export const projectList: Project[] = projects.map(p => ({
   title: p.title,
   short: shortTitles[p.title] ?? p.title,
   category: p.category,
+  featured: p.featured,
   company: p.company,
   description: p.description,
   highlights: p.highlights.slice(0, 4),

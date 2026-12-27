@@ -1,4 +1,5 @@
 import Image from "next/image";
+import { profile } from "@/data/profile";
 import Link from "next/link";
 import { lanes, minorSideProjects, projectList, sideProjects, SIDE_COLOR, stations, yearsOfExperience } from "@/lib/transit";
 import CopyButton from "./CopyButton";
@@ -24,23 +25,23 @@ export default function ClassicView({ showWriting }: { showWriting: boolean }) {
     <div className="classic">
       <header className="classic-top">
         <div className="id">
-          <h1>Yashwanth Kumar Vandanapu</h1>
-          <p>Senior Software Engineer, Toronto</p>
+          <h1>{profile.name}</h1>
+          <p>{profile.headline}</p>
         </div>
         <nav aria-label="Links" className="hud-links">
           <ViewToggle />
           {showWriting && <Link href="/blog" prefetch={false} className="hud-secondary">Writing</Link>}
           <a className="hud-secondary" href="https://github.com/yashwanth1796" target="_blank" rel="noopener noreferrer">GitHub</a>
-          <a className="hud-secondary" href="https://linkedin.com/in/Yashwanth-Vandanapu" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-          <a className="hud-resume" href="/Resume - Frontend.pdf" download>Resume</a>
+          <a className="hud-secondary" href={profile.linkedin} target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <a className="hud-resume" href={profile.primaryResume} download aria-label="Download full-stack resume (PDF)">Resume</a>
           <a className="cta" href="#contact">Contact</a>
         </nav>
       </header>
 
       <section className="intro" aria-labelledby="intro-title">
-        <h2 id="intro-title">I build React and Next.js products for large teams: shared UI foundations, accessible interfaces, and AI features that ship.</h2>
-        <p className="intro-facts"><span>{yearsOfExperience()}+ years</span><span>{stations.length} companies</span><span>Canada and India</span><span>Mentors engineers</span></p>
-        <p className="intro-ai">Works AI-first every day with Claude Code, Codex, Cursor and GitHub Copilot.</p>
+        <h2 id="intro-title">I build web apps, from React interfaces to Node.js APIs.</h2>
+        <p className="intro-facts"><span>{yearsOfExperience()}+ years</span><span>{stations.length} companies</span><span>Based in Canada</span></p>
+        <p className="intro-ai">At SurveyMonkey, I built the Wrench MCP server and connected it to Figma. Designers can now prototype in Claude Code with the same React components engineers use in production.</p>
         <ul className="intro-results" aria-label="Results">
           {results.map(r => (
             <li key={r.outcome}><strong>{r.outcome}</strong><span>{r.company}</span></li>
@@ -49,8 +50,8 @@ export default function ClassicView({ showWriting }: { showWriting: boolean }) {
         <div className="intro-actions">
           <a className="btn-primary" href="mailto:yashwanth.vandanapu@gmail.com">Email me</a>
           <CopyButton value="yashwanth.vandanapu@gmail.com" label="Copy email" className="copy-btn copy-btn-pill" />
-          <a className="btn-secondary" href="/Resume - Frontend.pdf" download>Download resume</a>
-          <a className="text-alt" href="/Resume - FullStack.pdf" download>Full-stack version</a>
+          <a className="btn-secondary" href={profile.primaryResume} download>Full-stack resume</a>
+          <a className="text-alt" href={profile.frontendResume} download>Frontend resume</a>
         </div>
       </section>
 
@@ -88,7 +89,7 @@ export default function ClassicView({ showWriting }: { showWriting: boolean }) {
                   <div className="tl-head">
                     <h3>{role.company}</h3>
                     {role.current && <span className="tag-now">Now</span>}
-                    <p className="tl-years">{role.years.replace("–", " – ")}</p>
+                    <p className="tl-years">{role.period}</p>
                   </div>
                   <p className="tl-role">{role.role}, {role.region}{role.employment && <span className="tag-contract">{role.employment}</span>}</p>
                   <p className="tl-summary">{role.summary}</p>
@@ -101,7 +102,7 @@ export default function ClassicView({ showWriting }: { showWriting: boolean }) {
                     <ul className="tl-projects" aria-label={`Projects at ${role.company}`}>
                       {role.projects.map(project => (
                         <li key={project.id}>
-                          <details>
+                          <details id={project.id} open={project.featured}>
                             <summary>
                               <span className="p-dot" aria-hidden="true" />
                               <span className="p-title">{project.title}</span>
@@ -205,20 +206,20 @@ export default function ClassicView({ showWriting }: { showWriting: boolean }) {
       <section id="contact" className="terminus-band" aria-labelledby="contact-title">
         <div className="terminus-inner">
           <h2 id="contact-title">Next stop: your team</h2>
-          <p>Hiring a senior front-end or full-stack engineer? Let’s talk.</p>
+          <p>{profile.contact}</p>
           <div className="intro-actions">
             <a className="btn-primary btn-invert" href="mailto:yashwanth.vandanapu@gmail.com">Email me</a>
-            <a className="btn-secondary btn-ghost" href="/Resume - Frontend.pdf" download>Download resume</a>
-            <a className="text-alt text-alt-invert" href="/Resume - FullStack.pdf" download>Full-stack version</a>
+            <a className="btn-secondary btn-ghost" href={profile.primaryResume} download>Full-stack resume</a>
+            <a className="text-alt text-alt-invert" href={profile.frontendResume} download>Frontend resume</a>
           </div>
           <p className="terminus-email">yashwanth.vandanapu@gmail.com</p>
           <div className="copy-row copy-row-invert">
             <CopyButton value="yashwanth.vandanapu@gmail.com" label="Copy email" />
-            <CopyButton value="https://linkedin.com/in/Yashwanth-Vandanapu" label="Copy LinkedIn" />
+            <CopyButton value={profile.linkedin} label="Copy LinkedIn" />
             <CopyButton value="https://github.com/yashwanth1796" label="Copy GitHub" />
           </div>
           <p className="terminus-links">
-            <a href="https://linkedin.com/in/Yashwanth-Vandanapu" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            <a href={profile.linkedin} target="_blank" rel="noopener noreferrer">LinkedIn</a>
             <a href="https://github.com/yashwanth1796" target="_blank" rel="noopener noreferrer">GitHub</a>
             {showWriting && <Link href="/blog" prefetch={false}>Writing</Link>}
           </p>

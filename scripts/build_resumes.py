@@ -7,10 +7,9 @@ from pathlib import Path
 import json
 from xml.sax.saxutils import escape
 from reportlab.lib import colors
-from reportlab.lib.enums import TA_LEFT
 from reportlab.lib.styles import ParagraphStyle
 from reportlab.lib.pagesizes import letter
-from reportlab.platypus import SimpleDocTemplate, Paragraph, Spacer, KeepTogether
+from reportlab.platypus import SimpleDocTemplate, Paragraph, KeepTogether
 
 ROOT = Path(__file__).resolve().parents[1]
 EXPERIENCES = json.loads((ROOT / 'src/data/experiences.json').read_text())
@@ -34,44 +33,62 @@ def years_of_experience(today=None):
 
 YEARS = f'{years_of_experience()}+ years'
 INK = colors.HexColor('#101828')
-BLUE = colors.HexColor('#2459db')
+BLUE = colors.HexColor('#1459a2')
 GRAY = colors.HexColor('#475467')
 STYLES = {
     'name': ParagraphStyle('name', fontName='Helvetica-Bold', fontSize=21, leading=25, textColor=INK, spaceAfter=7),
     'headline': ParagraphStyle('headline', fontName='Helvetica-Bold', fontSize=10.5, leading=14, textColor=BLUE, spaceAfter=8),
     'contact': ParagraphStyle('contact', fontName='Helvetica', fontSize=9, leading=13, textColor=GRAY),
     'section': ParagraphStyle('section', fontName='Helvetica-Bold', fontSize=10, leading=13, textColor=BLUE, spaceBefore=15, spaceAfter=8, keepWithNext=True),
-    'body': ParagraphStyle('body', fontName='Helvetica', fontSize=10, leading=14, textColor=INK, spaceAfter=5),
+    'body': ParagraphStyle('body', fontName='Helvetica', fontSize=10.5, leading=14.5, textColor=INK, spaceBefore=10, spaceAfter=5),
     'skill': ParagraphStyle('skill', fontName='Helvetica', fontSize=9.5, leading=13.2, textColor=INK, spaceAfter=4),
-    'role': ParagraphStyle('role', fontName='Helvetica-Bold', fontSize=11, leading=14, textColor=INK, spaceBefore=10, spaceAfter=3, keepWithNext=True),
+    'role': ParagraphStyle('role', fontName='Helvetica-Bold', fontSize=11.5, leading=15, textColor=INK, spaceBefore=13, spaceAfter=3, keepWithNext=True),
     'date': ParagraphStyle('date', fontName='Helvetica', fontSize=9, leading=12, textColor=GRAY, spaceAfter=6, keepWithNext=True),
-    'bullet': ParagraphStyle('bullet', fontName='Helvetica', fontSize=9.7, leading=13.5, leftIndent=10, firstLineIndent=-10, textColor=INK, spaceAfter=5),
+    'bullet': ParagraphStyle('bullet', fontName='Helvetica', fontSize=10, leading=13.8, leftIndent=12, bulletFontSize=9, textColor=INK, spaceAfter=5),
 }
 
 VARIANTS = {
     'Frontend': {
-        'headline': 'FRONT-END ENGINEERING | ARCHITECTURE & TECHNICAL LEADERSHIP',
-        'summary': 'Senior Software Engineer with ' + YEARS + ' of experience building enterprise web platforms. Leads modular React, Next.js, and TypeScript architecture, reusable components, and accessible user experiences. Combines hands-on delivery with mentoring, cross-functional collaboration, and Nx build and release automation. Brings production AI integration experience from SurveyMonkey and a broad foundation in APIs and data systems.',
+        'headline': 'Senior Software Engineer  |  Frontend Platforms and Design Systems',
+        'summary': (
+            f'I have {YEARS} of experience building accessible web applications with React, TypeScript and Vue. '
+            'At SurveyMonkey, I connected the Wrench design system to AI coding tools so designers could '
+            'prototype with the same React components engineers use in production.'
+        ),
         'skills': [
-            ('Front-end', 'React, Next.js, TypeScript, JavaScript, Vue 3, Redux, Pinia, HTML, CSS, Nx, Storybook'),
-            ('Architecture & quality', 'Micro-frontends, reusable components, performance optimization, Jest, React Testing Library, Cypress, WCAG 2.2 AA, AODA, NVDA, VoiceOver'),
-            ('Delivery & integration', 'GitHub Actions, Jenkins, Node.js, REST APIs, GraphQL, PostgreSQL, MongoDB'),
-            ('AI integration at SurveyMonkey', 'OpenAI APIs, LangChain, streaming interfaces, tool calling, RAG'),
-            ('AI-assisted development', 'Claude Code, Codex, Cursor, GitHub Copilot, ChatGPT, Claude'),
+            ('Frontend', 'React, Next.js, TypeScript, JavaScript, Vue 3, Angular, Redux, Pinia, HTML, CSS Modules'),
+            ('Design systems', 'Storybook, Figma MCP, Model Context Protocol (MCP), Claude Code, Cursor'),
+            ('Testing and accessibility', 'Playwright, Jest, React Testing Library, Cypress, WebdriverIO, WCAG, NVDA, WAVE'),
+            ('APIs and delivery', 'Node.js, REST, GraphQL, Nx, GitHub Actions, Jenkins, Splunk RUM'),
         ],
-        'sm_order': [0,1,2,3,6,4],
+        'sm_order': [0, 1, 2, 3, 4, 7],
+        'project': (
+            '<b>Interactive career map</b>  |  <link href="https://yashwanth-vandanapu.dev">yashwanth-vandanapu.dev</link><br/>'
+            'Built a Next.js portfolio that draws an interactive SVG transit map from the same career data used to '
+            'generate this resume. The map supports keyboard navigation, pinch zoom and reduced motion. '
+            'A list view keeps the content accessible without JavaScript.'
+        ),
     },
     'FullStack': {
-        'headline': 'FULL-STACK ENGINEERING | PLATFORM ARCHITECTURE & LEADERSHIP',
-        'summary': 'Senior Software Engineer with ' + YEARS + ' of experience delivering enterprise platforms across SaaS, financial services, telecom, and healthcare. Builds React and Next.js applications, Node.js and Python APIs, and SQL/NoSQL integrations. Combines modular architecture, infrastructure automation, and engineer mentoring with hands-on delivery. Recent work at SurveyMonkey includes production AI workflows and cloud deployments in partnership with platform teams.',
+        'headline': 'Senior Software Engineer  |  Full-Stack Applications and Developer Tools',
+        'summary': (
+            f'I have {YEARS} of experience building web applications across SaaS, banking and telecom. '
+            'I work on React interfaces, Node.js and Python APIs, and the tools teams use to ship and monitor them. '
+            'At SurveyMonkey, I built an MCP server that gave coding assistants access to the Wrench design system.'
+        ),
         'skills': [
-            ('Applications & APIs', 'TypeScript, JavaScript, React, Next.js, Vue, Node.js, Python, Express, REST, GraphQL'),
-            ('Data & infrastructure', 'PostgreSQL, MongoDB, MySQL, AWS, Terraform, Ansible, Docker'),
-            ('Architecture & delivery', 'Nx monorepos, micro-frontends, GitHub Actions, Jenkins, Jest, Cypress, React Testing Library, WCAG 2.2 AA'),
-            ('AI integration at SurveyMonkey', 'OpenAI APIs, LangChain, RAG, embeddings, tool calling, streaming UX'),
-            ('AI-assisted development', 'Claude Code, Codex, Cursor, GitHub Copilot, ChatGPT, Claude'),
+            ('Web and APIs', 'TypeScript, JavaScript, React, Next.js, Vue, Angular, Node.js, NestJS, Express, Python, FastAPI, REST, GraphQL'),
+            ('Data and infrastructure', 'PostgreSQL, MongoDB, MySQL, Prisma, AWS, Google Cloud, Docker, Terraform'),
+            ('Developer tools', 'Model Context Protocol (MCP), Figma MCP, Claude Code, Cursor, Nx, GitHub Actions, Jenkins'),
+            ('Testing and monitoring', 'Playwright, Jest, React Testing Library, Cypress, WebdriverIO, Splunk RUM'),
         ],
-        'sm_order': [0,5,3,4,2,6],
+        'sm_order': [5, 0, 1, 2, 3, 6, 7],
+        'project': (
+            '<b>PennyTogether</b>  |  Next.js, NestJS, PostgreSQL, Prisma, Plaid<br/>'
+            'Built a household finance app that combines spending across personal and joint accounts. '
+            'The import pipeline preserves original CSV rows, skips duplicates and applies merchant rules. '
+            'PostgreSQL enforces data isolation between households.'
+        ),
     },
 }
 
@@ -83,37 +100,45 @@ def paragraph(text, style='body'):
 
 def role(exp, highlights):
     content = [paragraph(clean(exp['company']) + ' | ' + clean(exp['role']), 'role'), paragraph(clean(exp['period']) + ' | ' + clean(exp['location']) + (' | ' + clean(exp['employment']) if exp.get('employment') else ''), 'date')]
-    content += [paragraph('- ' + clean(item), 'bullet') for item in highlights]
+    content += [Paragraph(clean(item), STYLES['bullet'], bulletText='•') for item in highlights]
     return KeepTogether(content)
 
 def footer(canvas, doc):
     canvas.saveState()
-    width, height = letter
+    width = letter[0]
     canvas.setStrokeColor(colors.HexColor('#d5dce6'))
     canvas.line(42, 35, width-42, 35)
     canvas.setFont('Helvetica', 8)
     canvas.setFillColor(GRAY)
     canvas.drawString(42, 22, 'Yashwanth Kumar Vandanapu')
     canvas.drawRightString(width-42, 22, f'Page {doc.page}')
-    if doc.page > 1:
-        canvas.setFont('Helvetica-Bold', 9)
-        canvas.drawString(42, height-31, 'YASHWANTH KUMAR VANDANAPU | EXPERIENCE CONTINUED')
     canvas.restoreState()
 
 def build(variant, config):
     output = ROOT / 'public' / f'Resume - {variant}.pdf'
-    doc = SimpleDocTemplate(str(output), pagesize=letter, topMargin=45, bottomMargin=48, leftMargin=42, rightMargin=42, title=f'Yashwanth Kumar Vandanapu - {variant} Engineering', author='Yashwanth Kumar Vandanapu')
-    story = [paragraph('Yashwanth Kumar Vandanapu','name'), paragraph(config['headline'],'headline')]
-    story += [paragraph('Toronto, Canada | 416-820-5970 | <link href="mailto:yashwanth.vandanapu@gmail.com">yashwanth.vandanapu@gmail.com</link>', 'contact'), paragraph('<link href="https://yashwanth-vandanapu.dev">yashwanth-vandanapu.dev</link> | <link href="https://linkedin.com/in/Yashwanth-Vandanapu">linkedin.com/in/Yashwanth-Vandanapu</link>', 'contact')]
-    story += [paragraph('PROFILE','section'), paragraph(config['summary'])]
-    story += [paragraph('TECHNICAL EXPERTISE','section')]
-    story += [paragraph('<b>' + clean(label) + ':</b> ' + clean(value), 'skill') for label,value in config['skills']]
-    story += [paragraph('PROFESSIONAL EXPERIENCE','section')]
-    story += [role(EXPERIENCES[0], [EXPERIENCES[0]['highlights'][i] for i in config['sm_order']])]
-    story += [role(EXPERIENCES[1], EXPERIENCES[1]['highlights'])]
-    for exp in EXPERIENCES[2:]:
-        story += [role(exp, exp['highlights'][:3])]
-    story += [paragraph('TECHNICAL LEADERSHIP','section'), paragraph('Mentoring engineers on architecture and coding standards; partnering across functions on product delivery; improving developer workflows through shared components, automated testing, and CI/CD. Experience working in globally distributed Agile teams.')]
+    doc = SimpleDocTemplate(
+        str(output), pagesize=letter, topMargin=45, bottomMargin=48, leftMargin=42, rightMargin=42,
+        title=f'Yashwanth Kumar Vandanapu - {variant} Engineering', author='Yashwanth Kumar Vandanapu',
+    )
+    story = [
+        paragraph('Yashwanth Kumar Vandanapu', 'name'),
+        paragraph(config['headline'], 'headline'),
+        paragraph('Greater Toronto Area, ON | 416-820-5970 | '
+                  '<link href="mailto:yashwanth.vandanapu@gmail.com">yashwanth.vandanapu@gmail.com</link>', 'contact'),
+        paragraph('<link href="https://yashwanth-vandanapu.dev">yashwanth-vandanapu.dev</link> | '
+                  '<link href="https://www.linkedin.com/in/yashwanth-vandanapu/">linkedin.com/in/yashwanth-vandanapu</link>', 'contact'),
+        paragraph(config['summary']),
+        paragraph('TECHNICAL EXPERTISE', 'section'),
+    ]
+    for label, value in config['skills']:
+        story.append(paragraph(f'<b>{clean(label)}</b> | {clean(value)}', 'skill'))
+    story.append(paragraph('PROFESSIONAL EXPERIENCE', 'section'))
+    for exp in EXPERIENCES:
+        highlights = exp['highlights']
+        if exp['company'] == 'SurveyMonkey':
+            highlights = [highlights[i] for i in config['sm_order']]
+        story.append(role(exp, highlights))
+    story += [paragraph('SELECTED PROJECT', 'section'), paragraph(config['project'])]
     doc.build(story, onFirstPage=footer, onLaterPages=footer)
     print(output)
 

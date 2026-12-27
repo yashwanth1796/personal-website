@@ -1,26 +1,35 @@
 [
   {
     "company": "SurveyMonkey",
-    "role": "Senior Software Engineer",
+    "role": "Senior Software Engineer I",
     "location": "Canada",
     "period": "October 2023 \u2013 Present",
-    "description": "Front-end architecture, shared components, and AI-assisted workflows for enterprise SaaS.",
+    "description": "I build shared React components and developer tools for SurveyMonkey. My Wrench MCP server connects our design system to AI coding assistants.",
     "highlights": [
-      "Led modular front-end architecture for enterprise SaaS applications using React, Next.js, TypeScript, and an Nx monorepo.",
-      "Architected reusable React and Next.js components, reducing code redundancy by 30%.",
-      "Delivered WCAG 2.2 AA-compliant interfaces with rigorous accessibility testing and front-end performance optimization.",
-      "Designed Nx monorepo CI/CD pipelines in GitHub Actions for builds, tests, linting, and releases across web apps and npm packages.",
-      "Integrated OpenAI APIs and LangChain into survey workflows, with streaming UI responses, tool calls, and schema-driven forms.",
-      "Built Node.js and Python APIs, GraphQL queries, and PostgreSQL/MongoDB integrations; partnered with platform teams on Terraform and AWS deployments.",
-      "Mentored engineers on React architecture, Redux state management, design patterns, and AI integration."
+      "Built the Wrench MCP server so engineers can find components and check usage guidelines in Claude Code and Cursor.",
+      "Integrated Figma MCP and designed a prototyping library so designers can try out flows with production React components.",
+      "Reduced duplicate code by 30% by sharing React and Next.js components across survey authoring workflows in an Nx monorepo.",
+      "Instrumented web applications with Splunk Real User Monitoring (RUM) to trace slow renders and investigate regressions.",
+      "Checked accessibility with NVDA and WAVE and added regression tests for survey, account and notification workflows.",
+      "Built REST and GraphQL APIs with Node.js and Python, including NestJS services in TypeScript.",
+      "Automated builds, tests and releases for applications and npm packages with GitHub Actions and Jenkins.",
+      "Mentored engineers on React architecture, accessibility and performance through code reviews and design discussions.",
+      "Built conversational interfaces that stream responses and handle tool calls across multi-step workflows."
     ],
     "tech": [
       "React",
       "Next.js",
       "TypeScript",
+      "JavaScript",
       "Nx",
       "Node.js",
+      "NestJS",
       "Python",
+      "GraphQL",
+      "MCP",
+      "Figma MCP",
+      "Playwright",
+      "Splunk RUM",
       "OpenAI",
       "LangChain",
       "AWS"
@@ -37,7 +46,7 @@
       "Led RRSP and TFSA workflow migration to Vue 3 using composable APIs and Pinia.",
       "Established Jest/Karma testing frameworks, cutting defects by 40%.",
       "Developed schema-driven forms and validation for investment and retirement workflows, collaborating with cross-functional teams on product goals.",
-      "Built Node.js APIs and REST integrations; used SQL queries and NoSQL caching to support form data and session recovery."
+      "Built Node.js APIs and REST integrations and used SQL queries and NoSQL caching to recover form sessions."
     ],
     "tech": [
       "Vue 3",
@@ -52,7 +61,7 @@
     "employment": "Contract"
   },
   {
-    "company": "CITI Bank",
+    "company": "Citi",
     "role": "Senior Software Engineer",
     "location": "Canada",
     "period": "August 2022 \u2013 March 2023",
@@ -72,8 +81,8 @@
     "employment": "Contract"
   },
   {
-    "company": "Telus",
-    "role": "Frontend/Full Stack Developer",
+    "company": "TELUS",
+    "role": "Frontend and Full Stack Developer",
     "location": "Canada",
     "period": "May 2021 \u2013 August 2022",
     "description": "Built micro-frontend architecture for internal provisioning workflows.",

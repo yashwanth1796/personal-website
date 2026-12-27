@@ -1,6 +1,7 @@
 "use client";
 
 import Image from "next/image";
+import { profile } from "@/data/profile";
 import Link from "next/link";
 import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from "react";
 import CopyButton from "./CopyButton";
@@ -400,6 +401,7 @@ export default function CareerMap({ showWriting }: { showWriting: boolean }) {
                   <g
                     key={stop.id}
                     className="project-stop"
+                    data-dim={(!dim && lane !== null && !stop.lanes.includes(lane)) || undefined}
                     data-selected={project === stop.id || undefined}
                     role="button"
                     tabIndex={0}
@@ -495,15 +497,15 @@ export default function CareerMap({ showWriting }: { showWriting: boolean }) {
 
       <header className="hud-top">
         <div className="id">
-          <h1>Yashwanth Kumar Vandanapu</h1>
-          <p>Senior Software Engineer, Toronto</p>
+          <h1>{profile.name}</h1>
+          <p>{profile.headline}</p>
         </div>
         <nav aria-label="Links" className="hud-links">
           <ViewToggle />
           {showWriting && <Link href="/blog" prefetch={false} className="hud-secondary">Writing</Link>}
           <a className="hud-secondary" href="https://github.com/yashwanth1796" target="_blank" rel="noopener noreferrer">GitHub</a>
-          <a className="hud-secondary" href="https://linkedin.com/in/Yashwanth-Vandanapu" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-          <a className="hud-resume" href="/Resume - Frontend.pdf" download>Resume</a>
+          <a className="hud-secondary" href={profile.linkedin} target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <a className="hud-resume" href={profile.primaryResume} download aria-label="Download full-stack resume (PDF)">Resume</a>
           <button type="button" className="cta" onClick={() => select(TERMINUS)}>Contact</button>
         </nav>
       </header>
@@ -639,19 +641,19 @@ export default function CareerMap({ showWriting }: { showWriting: boolean }) {
           <div className="panel-body" key="terminus">
             <ul className="panel-lines" aria-label="Lines continuing"><li style={{ "--c": "#15171a" } as React.CSSProperties}>Terminus</li></ul>
             <h2>Next stop: your team</h2>
-            <p className="panel-summary">Hiring a senior front-end or full-stack engineer? Let’s talk.</p>
+            <p className="panel-summary">{profile.contact}</p>
             <a className="panel-primary" href="mailto:yashwanth.vandanapu@gmail.com">Email me</a>
             <p className="panel-email">yashwanth.vandanapu@gmail.com</p>
             <div className="copy-row">
               <CopyButton value="yashwanth.vandanapu@gmail.com" label="Copy email" />
-              <CopyButton value="https://linkedin.com/in/Yashwanth-Vandanapu" label="Copy LinkedIn" />
+              <CopyButton value={profile.linkedin} label="Copy LinkedIn" />
               <CopyButton value="https://github.com/yashwanth1796" label="Copy GitHub" />
             </div>
             <div className="panel-actions">
-              <a href="/Resume - Frontend.pdf" download><Icon d={icons.down} />Resume (PDF)</a>
-              <a href="https://linkedin.com/in/Yashwanth-Vandanapu" target="_blank" rel="noopener noreferrer"><Icon d={icons.out} />LinkedIn</a>
+              <a href={profile.primaryResume} download><Icon d={icons.down} />Full-stack resume (PDF)</a>
+              <a href={profile.linkedin} target="_blank" rel="noopener noreferrer"><Icon d={icons.out} />LinkedIn</a>
               <a href="https://github.com/yashwanth1796" target="_blank" rel="noopener noreferrer"><Icon d={icons.out} />GitHub</a>
-              <a className="panel-alt" href="/Resume - FullStack.pdf" download>Full-stack version of resume</a>
+              <a className="panel-alt" href={profile.frontendResume} download>Frontend resume (PDF)</a>
               {showWriting && <Link href="/blog" prefetch={false}><Icon d={icons.next} />Writing</Link>}
             </div>
           </div>

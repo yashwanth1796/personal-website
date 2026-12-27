@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import Link from "next/link";
+import { profile } from "@/data/profile";
 import BlogCard from "@/components/BlogCard";
 import type { BlogPost } from "@/lib/notion";
 
@@ -123,8 +124,8 @@ export default function BlogPageClient({ posts, tags }: BlogPageClientProps) {
           <p className="text-text-secondary mb-6">
             Have questions about these topics or want to discuss a project?
           </p>
-          <Link
-            href="/#contact"
+          <a
+            href={profile.contactUrl}
             className="inline-flex items-center gap-2 px-6 py-3 bg-accent text-midnight font-semibold rounded-xl hover:bg-accent-light transition-all"
           >
             Get in Touch
@@ -141,7 +142,7 @@ export default function BlogPageClient({ posts, tags }: BlogPageClientProps) {
                 d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3"
               />
             </svg>
-          </Link>
+          </a>
         </div>
       </section>
     </main>

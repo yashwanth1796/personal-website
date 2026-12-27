@@ -1,51 +1,80 @@
 [
   {
-    "title": "Survey authoring & shared UI foundations",
-    "category": "Enterprise SaaS • AI/LLM",
-    "description": "Built reusable React and Next.js modules in an Nx monorepo for enterprise survey authoring, with AI assistance for content generation, routing, and validation.",
+    "title": "Wrench MCP server & Figma integration",
+    "featured": true,
+    "category": "Design systems • Developer tools",
+    "company": "SurveyMonkey",
+    "description": "Designers can prototype a flow in Claude Code using the same React components that engineers ship in SurveyMonkey.",
     "highlights": [
-      "Reusable React and Next.js components reduced code redundancy by 30%.",
-      "OpenAI Assistants API integration for intelligent routing",
-      "LangChain agents for automated metadata extraction",
-      "Streaming UI responses with dynamic multi-step workflows",
-      "Schema-driven form generation with intelligent assistance"
+      "Made component discovery and usage guidance available in Claude Code and Cursor",
+      "Connected Figma designs to Wrench through MCP and design system plugins",
+      "Provided guidance for migrating legacy styles from JSS to CSS Modules"
+    ],
+    "tech": [
+      "React",
+      "TypeScript",
+      "MCP",
+      "Figma MCP",
+      "Claude Code",
+      "Cursor"
+    ],
+    "caseStudy": {
+      "problem": "A prototype can look right in Figma and still use controls that behave differently from the ones in the product. Coding assistants also need to know which components already exist.",
+      "role": "I built the Model Context Protocol (MCP) server for Wrench, SurveyMonkey’s design system. I also integrated Figma MCP and designed the prototyping library.",
+      "decisions": [
+        "Let engineers look up components and check their usage in the tools they already use.",
+        "Use the production React library in prototypes so designers can try real interactions.",
+        "Keep code changes in the editor. The server supplies guidance for migration and validation."
+      ],
+      "result": "Designers can test a flow with working controls, and engineers can review it against the same component guidelines."
+    }
+  },
+  {
+    "title": "Survey authoring & shared UI foundations",
+    "category": "Design systems • Enterprise SaaS",
+    "description": "I built shared React and Next.js components for survey authoring and worked on the survey header, account header and notification centre.",
+    "highlights": [
+      "Tracked rendering regressions in production with Splunk Real User Monitoring (RUM).",
+      "Checked accessibility with NVDA and WAVE and tested survey, account and notification workflows.",
+      "Automated builds, tests and package releases with GitHub Actions."
     ],
     "tech": [
       "React",
       "Next.js",
-      "NX",
-      "OpenAI",
-      "LangChain",
+      "Nx",
+      "Splunk RUM",
+      "Jest",
+      "WebdriverIO",
       "TypeScript"
     ],
     "company": "SurveyMonkey",
     "focus": "Modular architecture / Reusable components / Accessible workflows",
-    "outcome": "30% less code redundancy",
+    "outcome": "30% less duplicate code",
     "scope": [
       "React + Next.js",
       "Nx monorepo",
       "Shared UI + CI/CD"
     ],
     "caseStudy": {
-      "problem": "Enterprise survey-authoring apps were built with duplicated front-end code, and survey authors needed AI help with content, routing and validation.",
-      "role": "Led the modular front-end architecture in React, Next.js and TypeScript, and integrated OpenAI and LangChain into the authoring workflow.",
+      "problem": "Several survey authoring apps maintained separate copies of the same interface code. A fix to one copy could leave the others behind.",
+      "role": "I led the work to share React and Next.js components across apps in an Nx monorepo.",
       "decisions": [
-        "Moved shared UI into an Nx monorepo of reusable React and Next.js components, instead of per-app copies",
-        "Built GitHub Actions pipelines for builds, tests, linting and releases across web apps and npm packages",
-        "Streamed AI responses into the UI, with tool calls and schema-driven forms"
+        "Packaged common controls so teams could reuse them across survey workflows.",
+        "Ran automated checks in GitHub Actions before releasing packages.",
+        "Used Splunk RUM to investigate slow rendering after release."
       ],
-      "result": "30% less code redundancy, WCAG 2.2 AA-compliant interfaces, and AI-assisted survey authoring in production."
+      "result": "Sharing the components cut duplicate code by 30%."
     }
   },
   {
-    "title": "Conversational Bot UI Framework",
+    "title": "Conversational interfaces",
     "category": "AI/LLM • React Components",
-    "description": "Developed reusable conversational and bot-driven UI components supporting streaming responses, tool calls, fallback chains, and dynamic multi-step workflows for enterprise applications.",
+    "description": "I built reusable React components that show a response as it arrives, handle tool calls and guide survey authors through multi-step forms.",
     "highlights": [
       "Real-time streaming response handling",
       "Function calling and tool integration",
       "Fallback chain management",
-      "Accessible, WCAG 2.2 AA-compliant interface"
+      "Accessible, schema-driven forms"
     ],
     "tech": [
       "React",
@@ -110,7 +139,7 @@
       "PostgreSQL",
       "REST APIs"
     ],
-    "company": "CITI Bank",
+    "company": "Citi",
     "focus": "State management / Approval workflows / Report caching",
     "outcome": "25% improvement in workflow efficiency",
     "scope": [
@@ -147,7 +176,7 @@
       "Terraform",
       "Ansible"
     ],
-    "company": "Telus"
+    "company": "TELUS"
   },
   {
     "title": "Healthcare Workflow Platform",

@@ -156,23 +156,24 @@
     "title": "This site",
     "short": "This site",
     "years": "2025–now",
-    "description": "This portfolio: a Next.js site with a Notion-powered blog and this interactive career map.",
+    "description": "An interactive career map built with Next.js and TypeScript, with a technical blog powered by Notion.",
     "highlights": [
-      "Blog content comes from the Notion API with hourly revalidation, RSS, sitemap and generated social images",
-      "The career map is hand-built SVG with pan, pinch-zoom, inertia and keyboard navigation",
-      "Built AI-first with Claude Code, with reduced-motion support and a plain List view"
+      "A daily GitHub Actions build fetches posts from Notion and generates the RSS feed, sitemap and social images",
+      "The SVG map supports panning, pinch zoom and keyboard navigation",
+      "A reduced-motion option and a list view keep the portfolio usable without animation or JavaScript"
     ],
     "tech": [
       "Next.js",
       "React",
       "TypeScript",
-      "Notion API"
+      "Notion API",
+      "Cloudflare"
     ],
     "link": "https://github.com/yashwanth1796/personal-website",
     "linkLabel": "View on GitHub",
     "ai": false,
-    "problem": "A resume can claim front-end craft, but it can’t show it.",
-    "how": "One set of career data drives everything. The map’s stations, lanes and 45° routes are computed from it and drawn as SVG, with pointer-event panning, pinch zoom and inertia. The List view and both resume PDFs come from the same data, and the blog is pulled from Notion with hourly revalidation."
+    "problem": "Some visitors want to explore how my work connects across roles. Others need to scan a résumé in under a minute.",
+    "how": "One set of career data drives the SVG map, the list view and both PDF résumés. Next.js generates static pages from that data and the blog posts in Notion. Cloudflare serves the finished site."
   },
   {
     "id": "fittrack",

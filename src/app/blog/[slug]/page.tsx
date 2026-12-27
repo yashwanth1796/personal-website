@@ -1,3 +1,4 @@
+import { profile } from "@/data/profile";
 import { serializeJsonLd } from "@/lib/serialization";
 import { getPostBySlug, getStaticPostParams, calculateReadingTime } from "@/lib/notion";
 import { notFound } from "next/navigation";
@@ -268,22 +269,21 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
               <h3 className="text-2xl font-bold mb-1">Yashwanth Kumar Vandanapu</h3>
               <p className="text-accent mb-4">Senior Software Engineer</p>
               <p className="text-text-secondary leading-relaxed mb-6">
-                Building enterprise-scale platforms with React, Next.js, and AI/LLM integrations. 
-                Passionate about accessible design, developer experience, and pushing the boundaries 
-                of what&apos;s possible on the web.
+                I build accessible React interfaces, Node.js APIs and tools that connect
+                design systems to AI coding assistants.
               </p>
               <div className="flex flex-wrap gap-3">
-                <Link
-                  href="/#contact"
+                <a
+                  href={profile.contactUrl}
                   className="inline-flex items-center gap-2 px-5 py-2.5 bg-accent text-midnight font-semibold rounded-xl hover:bg-accent/90 transition-colors"
                 >
                   <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
                     <path strokeLinecap="round" strokeLinejoin="round" d="M21.75 6.75v10.5a2.25 2.25 0 01-2.25 2.25h-15a2.25 2.25 0 01-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0019.5 4.5h-15a2.25 2.25 0 00-2.25 2.25m19.5 0v.243a2.25 2.25 0 01-1.07 1.916l-7.5 4.615a2.25 2.25 0 01-2.36 0L3.32 8.91a2.25 2.25 0 01-1.07-1.916V6.75" />
                   </svg>
                   Get in touch
-                </Link>
+                </a>
                 <a
-                  href="https://linkedin.com/in/Yashwanth-Vandanapu"
+                  href={profile.linkedin}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex items-center gap-2 px-5 py-2.5 bg-slate-medium/50 text-text-primary font-semibold rounded-xl hover:bg-slate-medium transition-colors border border-slate-medium"

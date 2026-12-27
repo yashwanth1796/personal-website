@@ -1,5 +1,6 @@
+import { profile } from "@/data/profile";
 import { serializeJsonLd } from "@/lib/serialization";
-import { yearsOfExperience } from "@/lib/transit";
+import { stations, yearsOfExperience } from "@/lib/transit";
 import type { Metadata } from "next";
 import { Overpass } from "next/font/google";
 import "./globals.css";
@@ -10,86 +11,57 @@ const overpass = Overpass({ subsets: ["latin"], variable: "--font-overpass", dis
 
 // Computed at build time; the daily scheduled rebuild keeps the years current.
 export function generateMetadata(): Metadata {
-  const years = `${yearsOfExperience()}+ years`;
+  const title = `${profile.name} | ${profile.headline}`;
+  const description = `Full-stack engineer in Canada with ${yearsOfExperience()}+ years building accessible web apps, Node.js APIs and AI developer tools, including SurveyMonkey’s Wrench MCP server.`;
   return {
-  metadataBase: new URL(siteUrl),
-  title: {
-    default: "Yashwanth Kumar Vandanapu | Senior Software Engineer",
-    template: "%s | Yashwanth Kumar Vandanapu",
-  },
-  description:
-    `Senior Software Engineer with ${years} of experience building enterprise-scale React applications, AI/LLM integrations, and accessible (WCAG 2.2 AA) web platforms. Expert in Next.js and TypeScript, working AI-first with Claude Code, Codex, Cursor, and GitHub Copilot.`,
-  keywords: [
-    "Yashwanth Kumar Vandanapu",
-    "Senior Software Engineer",
-    "React Developer",
-    "Next.js Developer",
-    "TypeScript Expert",
-    "Full Stack Developer",
-    "Frontend Developer",
-    "AI Engineer",
-    "LLM Integration",
-    "LangChain Developer",
-    "Enterprise Applications",
-    "Web Accessibility",
-    "WCAG 2.2",
-    "AI-assisted development",
-    "Toronto Developer",
-    "Canada Software Engineer",
-  ],
-  authors: [{ name: "Yashwanth Kumar Vandanapu", url: siteUrl }],
-  creator: "Yashwanth Kumar Vandanapu",
-  publisher: "Yashwanth Kumar Vandanapu",
-  robots: {
-    index: true,
-    follow: true,
-    googleBot: {
+    metadataBase: new URL(siteUrl),
+    title: { default: title, template: `%s | ${profile.name}` },
+    description,
+    keywords: [profile.name, "Senior Software Engineer", "Full-stack development", ...specialties],
+    authors: [{ name: profile.name, url: siteUrl }],
+    creator: profile.name,
+    publisher: profile.name,
+    robots: {
       index: true,
       follow: true,
-      "max-video-preview": -1,
-      "max-image-preview": "large",
-      "max-snippet": -1,
-    },
-  },
-  openGraph: {
-    type: "website",
-    locale: "en_US",
-    url: siteUrl,
-    siteName: "Yashwanth Kumar Vandanapu",
-    title: "Yashwanth Kumar Vandanapu | Senior Software Engineer",
-    description:
-      `Senior Software Engineer specializing in React, Next.js, AI/LLM integrations, and enterprise-scale platforms. ${years} of experience building accessible, high-performance web applications.`,
-    images: [
-      {
-        url: "/opengraph-image",
-        width: 1200,
-        height: 630,
-        alt: "Yashwanth Kumar Vandanapu - Senior Software Engineer",
+      googleBot: {
+        index: true,
+        follow: true,
+        "max-video-preview": -1,
+        "max-image-preview": "large",
+        "max-snippet": -1,
       },
-    ],
-  },
-  twitter: {
-    card: "summary_large_image",
-    title: "Yashwanth Kumar Vandanapu | Senior Software Engineer",
-    description:
-      "Senior Software Engineer specializing in React, Next.js, AI/LLM integrations, and enterprise-scale platforms.",
-    images: ["/opengraph-image"],
-    creator: "@yashwanth_v",
-  },
-  alternates: {
-    canonical: siteUrl,
-    types: {
-      "application/rss+xml": "/feed.xml",
     },
-  },
-  category: "technology",
-  verification: {
-    // Add your verification codes here when you have them
-    // google: "your-google-verification-code",
-    // yandex: "your-yandex-verification-code",
-  },
+    openGraph: {
+      type: "website",
+      locale: "en_CA",
+      url: siteUrl,
+      siteName: profile.name,
+      title,
+      description,
+      images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: title }],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title,
+      description,
+      images: ["/opengraph-image"],
+      creator: "@yashwanth_v",
+    },
+    alternates: {
+      canonical: siteUrl,
+      types: { "application/rss+xml": "/feed.xml" },
+    },
+    category: "technology",
   };
 }
+
+const currentRole = stations.find(station => station.current);
+const specialties = [
+  "React", "Vue", "Angular", "Next.js", "TypeScript", "JavaScript", "NestJS", "Node.js",
+  "Design systems", "Web accessibility", "Playwright", "AI agent workflows",
+  "Model Context Protocol (MCP)", "Figma MCP", "Splunk RUM",
+];
 
 // JSON-LD Structured Data
 const jsonLd = {
@@ -98,40 +70,18 @@ const jsonLd = {
     {
       "@type": "Person",
       "@id": `${siteUrl}/#person`,
-      name: "Yashwanth Kumar Vandanapu",
+      name: profile.name,
       url: siteUrl,
       image: `${siteUrl}/opengraph-image`,
-      jobTitle: "Senior Software Engineer",
-      worksFor: {
+      jobTitle: currentRole?.role ?? "Senior Software Engineer",
+      worksFor: currentRole && {
         "@type": "Organization",
-        name: "SurveyMonkey",
+        name: currentRole.company,
       },
-      alumniOf: [
-        {
-          "@type": "CollegeOrUniversity",
-          name: "Conestoga College",
-        },
-        {
-          "@type": "CollegeOrUniversity",
-          name: "JNTU Kakinada",
-        },
-      ],
-      knowsAbout: [
-        "React",
-        "Next.js",
-        "TypeScript",
-        "JavaScript",
-        "AI/LLM Integration",
-        "LangChain",
-        "Web Accessibility",
-        "WCAG 2.2",
-        "AI-assisted development",
-        "Enterprise Software Development",
-        "Frontend Development",
-        "Full Stack Development",
-      ],
+      alumniOf: { "@type": "CollegeOrUniversity", name: "UPES" },
+      knowsAbout: specialties,
       sameAs: [
-        "https://linkedin.com/in/Yashwanth-Vandanapu",
+        profile.linkedin,
         "https://github.com/yashwanth1796",
       ],
     },
@@ -139,12 +89,11 @@ const jsonLd = {
       "@type": "WebSite",
       "@id": `${siteUrl}/#website`,
       url: siteUrl,
-      name: "Yashwanth Kumar Vandanapu",
+      name: profile.name,
       description: "Personal portfolio and blog of Yashwanth Kumar Vandanapu, Senior Software Engineer",
       publisher: {
         "@id": `${siteUrl}/#person`,
       },
-
     },
     {
       "@type": "ProfilePage",

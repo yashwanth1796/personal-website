@@ -1,117 +1,171 @@
 %PDF-1.4
-%“Œ‹ž ReportLab Generated PDF document (opensource)
 1 0 obj
-<<
-/F1 2 0 R /F2 3 0 R
->>
+<< /Type /Catalog /Pages 2 0 R >>
 endobj
 2 0 obj
-<<
-/BaseFont /Helvetica /Encoding /WinAnsiEncoding /Name /F1 /Subtype /Type1 /Type /Font
->>
+<< /Type /Pages /Kids [5 0 R 6 0 R] /Count 2 >>
 endobj
 3 0 obj
-<<
-/BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding /Name /F2 /Subtype /Type1 /Type /Font
->>
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
 endobj
 4 0 obj
-<<
-/A <<
-/S /URI /Type /Action /URI (mailto:yashwanth.vandanapu@gmail.com)
->> /Border [ 0 0 0 ] /Rect [ 186.258 676.2 326.451 687 ] /Subtype /Link /Type /Annot
->>
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
 endobj
 5 0 obj
-<<
-/A <<
-/S /URI /Type /Action /URI (https://yashwanth-vandanapu.dev)
->> /Border [ 0 0 0 ] /Rect [ 48 663.2 155.559 674 ] /Subtype /Link /Type /Annot
->>
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 10 0 R /Annots [7 0 R 8 0 R 9 0 R] >>
 endobj
 6 0 obj
-<<
-/A <<
-/S /URI /Type /Action /URI (https://linkedin.com/in/Yashwanth-Vandanapu)
->> /Border [ 0 0 0 ] /Rect [ 162.903 663.2 318.477 674 ] /Subtype /Link /Type /Annot
->>
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 12 0 R /Annots [11 0 R] >>
 endobj
 7 0 obj
-<<
-/Annots [ 4 0 R 5 0 R 6 0 R ] /Contents 12 0 R /MediaBox [ 0 0 612 792 ] /Parent 11 0 R /Resources <<
-/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
->> /Rotate 0 
-  /Trans <<
-
->> /Type /Page
->>
+<< /Type /Annot /Subtype /Link /Rect [222.762 676 362.955 687] /Border [0 0 0] /A << /S /URI /URI (mailto:yashwanth.vandanapu@gmail.com) >> >>
 endobj
 8 0 obj
-<<
-/Contents 13 0 R /MediaBox [ 0 0 612 792 ] /Parent 11 0 R /Resources <<
-/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
->> /Rotate 0 /Trans <<
-
->> 
-  /Type /Page
->>
+<< /Type /Annot /Subtype /Link /Rect [48 663 155.559 674] /Border [0 0 0] /A << /S /URI /URI (https://yashwanth-vandanapu.dev) >> >>
 endobj
 9 0 obj
-<<
-/PageMode /UseNone /Pages 11 0 R /Type /Catalog
->>
+<< /Type /Annot /Subtype /Link /Rect [162.903 663 315.471 674] /Border [0 0 0] /A << /S /URI /URI (https://www.linkedin.com/in/yashwanth-vandanapu/) >> >>
 endobj
 10 0 obj
-<<
-/Author (Yashwanth Kumar Vandanapu) /CreationDate (D:20261102150512-05'00') /Creator (\(unspecified\)) /Keywords () /ModDate (D:20261102150512-05'00') /Producer (ReportLab PDF Library - \(opensource\)) 
-  /Subject (\(unspecified\)) /Title (Yashwanth Kumar Vandanapu - Frontend Engineering) /Trapped /False
->>
+<< /Length 5640 >>
+stream
+q 0.835 0.863 0.902 RG 1 w 42 35 m 570 35 l S Q
+BT /F2 21 Tf 0.063 0.094 0.157 rg 1 0 0 1 48 720 Tm (Yashwanth Kumar Vandanapu) Tj ET
+BT /F2 10.5 Tf 0.078 0.349 0.635 rg 1 0 0 1 48 698.5 Tm (Senior Software Engineer | Frontend Platforms and Design Systems) Tj ET
+BT /F1 9 Tf 0.278 0.329 0.404 rg 1 0 0 1 48 678 Tm (Greater Toronto Area, ON | 416-820-5970 | ) Tj ET
+BT /F1 9 Tf 0.278 0.329 0.404 rg 1 0 0 1 222.762 678 Tm (yashwanth.vandanapu@gmail.com) Tj ET
+BT /F1 9 Tf 0.278 0.329 0.404 rg 1 0 0 1 48 665 Tm (yashwanth-vandanapu.dev) Tj ET
+BT /F1 9 Tf 0.278 0.329 0.404 rg 1 0 0 1 155.559 665 Tm ( | ) Tj ET
+BT /F1 9 Tf 0.278 0.329 0.404 rg 1 0 0 1 162.903 665 Tm (linkedin.com/in/yashwanth-vandanapu) Tj ET
+BT /F1 10.5 Tf 0.063 0.094 0.157 rg 1 0 0 1 48 640.5 Tm (I have 9+ years of experience building accessible web applications with React, TypeScript and Vue. At ) Tj ET
+BT /F1 10.5 Tf 0.063 0.094 0.157 rg 1 0 0 1 48 626 Tm (SurveyMonkey, I connected the Wrench design system to AI coding tools so designers could prototype with the) Tj ET
+BT /F1 10.5 Tf 0.063 0.094 0.157 rg 1 0 0 1 48 611.5 Tm (same React components engineers use in production.) Tj ET
+BT /F2 10 Tf 0.078 0.349 0.635 rg 1 0 0 1 48 577.5 Tm (TECHNICAL EXPERTISE) Tj ET
+BT /F2 9.5 Tf 0.063 0.094 0.157 rg 1 0 0 1 48 557 Tm (Frontend) Tj ET
+BT /F1 9.5 Tf 0.063 0.094 0.157 rg 1 0 0 1 89.163 557 Tm ( | React, Next.js, TypeScript, JavaScript, Vue 3, Angular, Redux, Pinia, HTML, CSS Modules) Tj ET
+BT /F2 9.5 Tf 0.063 0.094 0.157 rg 1 0 0 1 48 539.8 Tm (Design systems) Tj ET
+BT /F1 9.5 Tf 0.063 0.094 0.157 rg 1 0 0 1 120.333 539.8 Tm ( | Storybook, Figma MCP, Model Context Protocol \(MCP\), Claude Code, Cursor) Tj ET
+BT /F2 9.5 Tf 0.063 0.094 0.157 rg 1 0 0 1 48 522.6 Tm (Testing and accessibility) Tj ET
+BT /F1 9.5 Tf 0.063 0.094 0.157 rg 1 0 0 1 160.461 522.6 Tm ( | Playwright, Jest, React Testing Library, Cypress, WebdriverIO, WCAG, NVDA, WAVE) Tj ET
+BT /F2 9.5 Tf 0.063 0.094 0.157 rg 1 0 0 1 48 505.4 Tm (APIs and delivery) Tj ET
+BT /F1 9.5 Tf 0.063 0.094 0.157 rg 1 0 0 1 127.202 505.4 Tm ( | Node.js, REST, GraphQL, Nx, GitHub Actions, Jenkins, Splunk RUM) Tj ET
+BT /F2 10 Tf 0.078 0.349 0.635 rg 1 0 0 1 48 472.7 Tm (PROFESSIONAL EXPERIENCE) Tj ET
+BT /F2 11.5 Tf 0.063 0.094 0.157 rg 1 0 0 1 48 437.2 Tm (SurveyMonkey | Senior Software Engineer I) Tj ET
+BT /F1 9 Tf 0.278 0.329 0.404 rg 1 0 0 1 48 421.7 Tm (October 2023 - Present | Canada) Tj ET
+BT /F1 9 Tf 0.063 0.094 0.157 rg 1 0 0 1 48 402.7 Tm (\225) Tj ET
+BT /F1 10 Tf 0.063 0.094 0.157 rg 1 0 0 1 60 402.7 Tm (Built the Wrench MCP server so engineers can find components and check usage ) Tj ET
+BT /F1 10 Tf 0.063 0.094 0.157 rg 1 0 0 1 60 388.9 Tm (guidelines in Claude Code and Cursor.) Tj ET
+BT /F1 9 Tf 0.063 0.094 0.157 rg 1 0 0 1 48 370.1 Tm (\225) Tj ET
+BT /F1 10 Tf 0.063 0.094 0.157 rg 1 0 0 1 60 370.1 Tm (Integrated Figma MCP and designed a prototyping library so designers can try out flows ) Tj ET
+BT /F1 10 Tf 0.063 0.094 0.157 rg 1 0 0 1 60 356.3 Tm (with production React components.) Tj ET
+BT /F1 9 Tf 0.063 0.094 0.157 rg 1 0 0 1 48 337.5 Tm (\225) Tj ET
+BT /F1 10 Tf 0.063 0.094 0.157 rg 1 0 0 1 60 337.5 Tm (Reduced duplicate code by 30% by sharing React and Next.js components across survey ) Tj ET
+BT /F1 10 Tf 0.063 0.094 0.157 rg 1 0 0 1 60 323.7 Tm (authoring workflows in an Nx monorepo.) Tj ET
+BT /F1 9 Tf 0.063 0.094 0.157 rg 1 0 0 1 48 304.9 Tm (\225) Tj ET
+BT /F1 10 Tf 0.063 0.094 0.157 rg 1 0 0 1 60 304.9 Tm (Instrumented web applications with Splunk Real User Monitoring \(RUM\) to trace slow ) Tj ET
+BT /F1 10 Tf 0.063 0.094 0.157 rg 1 0 0 1 60 291.1 Tm (renders and investigate regressions.) Tj ET
+BT /F1 9 Tf 0.063 0.094 0.157 rg 1 0 0 1 48 272.3 Tm (\225) Tj ET
+BT /F1 10 Tf 0.063 0.094 0.157 rg 1 0 0 1 60 272.3 Tm (Checked accessibility with NVDA and WAVE and added regression tests for survey, ) Tj ET
+BT /F1 10 Tf 0.063 0.094 0.157 rg 1 0 0 1 60 258.5 Tm (account and notification workflows.) Tj ET
+BT /F1 9 Tf 0.063 0.094 0.157 rg 1 0 0 1 48 239.7 Tm (\225) Tj ET
+BT /F1 10 Tf 0.063 0.094 0.157 rg 1 0 0 1 60 239.7 Tm (Mentored engineers on React architecture, accessibility and performance through code ) Tj ET
+BT /F1 10 Tf 0.063 0.094 0.157 rg 1 0 0 1 60 225.9 Tm (reviews and design discussions.) Tj ET
+BT /F2 11.5 Tf 0.063 0.094 0.157 rg 1 0 0 1 48 192.6 Tm (Canada Life Digital Hub | Application Developer) Tj ET
+BT /F1 9 Tf 0.278 0.329 0.404 rg 1 0 0 1 48 177.1 Tm (March 2023 - September 2023 | Canada | Contract) Tj ET
+BT /F1 9 Tf 0.063 0.094 0.157 rg 1 0 0 1 48 158.1 Tm (\225) Tj ET
+BT /F1 10 Tf 0.063 0.094 0.157 rg 1 0 0 1 60 158.1 Tm (Led RRSP and TFSA workflow migration to Vue 3 using composable APIs and Pinia.) Tj ET
+BT /F1 9 Tf 0.063 0.094 0.157 rg 1 0 0 1 48 139.3 Tm (\225) Tj ET
+BT /F1 10 Tf 0.063 0.094 0.157 rg 1 0 0 1 60 139.3 Tm (Established Jest/Karma testing frameworks, cutting defects by 40%.) Tj ET
+BT /F1 9 Tf 0.063 0.094 0.157 rg 1 0 0 1 48 120.5 Tm (\225) Tj ET
+BT /F1 10 Tf 0.063 0.094 0.157 rg 1 0 0 1 60 120.5 Tm (Developed schema-driven forms and validation for investment and retirement workflows, ) Tj ET
+BT /F1 10 Tf 0.063 0.094 0.157 rg 1 0 0 1 60 106.7 Tm (collaborating with cross-functional teams on product goals.) Tj ET
+BT /F1 9 Tf 0.063 0.094 0.157 rg 1 0 0 1 48 87.9 Tm (\225) Tj ET
+BT /F1 10 Tf 0.063 0.094 0.157 rg 1 0 0 1 60 87.9 Tm (Built Node.js APIs and REST integrations and used SQL queries and NoSQL caching to recover form sessions.) Tj ET
+BT /F1 8 Tf 0.278 0.329 0.404 rg 1 0 0 1 42 22 Tm (Yashwanth Kumar Vandanapu) Tj ET
+BT /F1 8 Tf 0.278 0.329 0.404 rg 1 0 0 1 544.648 22 Tm (Page 1) Tj ET
+endstream
 endobj
 11 0 obj
-<<
-/Count 2 /Kids [ 7 0 R 8 0 R ] /Type /Pages
->>
+<< /Type /Annot /Subtype /Link /Rect [168.036 149.7 293.521 162.2] /Border [0 0 0] /A << /S /URI /URI (https://yashwanth-vandanapu.dev) >> >>
 endobj
 12 0 obj
-<<
-/Filter [ /ASCII85Decode /FlateDecode ] /Length 2336
->>
+<< /Length 5257 >>
 stream
-Gau0D?$G9t&q0MXW0cS,"D%.UJF#oGN,92d)5PLE4uQ;k4-nAg[q$"rr8Y8tompph"Xfltk:cs1?$32dh-2HEqY8CdT0WnTabTI\'2/f3/XVRWJA6W&J+i&n0sV&8fE#LC>!lp&`jfrI>nbdjB*gO5fE6q<0^Piu#e[KaV3+qpCq/RfL,Br2[L%\JCLIppl.]^k!jPZ7Qt81c*<,*@d.o>WGE4#kmbkQ:-3CoC,U<[fo,kdJ"8j7kRZ.OWNaoTEW-WbYFqi0?Xe-1r*Fo:?dm_an>e^Ela/mJs)!8US\b:rgqV\;`cS%"9;rP"d$J%d?IXW0h*=n%[cN;b=5_Un7h,PT(YC>/67[ViT`POXq51XR-(l^'O'84ZmqKD,tB$1RL/[+<[fk`fY?GR:Kf$irq5F_MaY@m>fi77L@5+O640q2Flf&$(IeXGFC3Kg&<J8#haR5!4&]t(,hn[[RL`k*qDMM),]E_Nr$ZMM8N(s2=O3ebkn.\ZB/(%7Jp9NYg.4DrCV.JV5qXMaetn4#qjMVRJB,F7-6O<lBSF-`?JqqaDOa)/G!gKT%#JdW=HbeEL7%B$O9hd4SEZaN+$GPk3>]1"-S$Dm"=nS#eL!0;')7j9A*Or[1D(%B;+lf4UF:Pk1K[m7^*<%saD'K.t0YXU^I8Oc,uR&'4B2ipKSgN!m!!u@,S&n2pE&U)?dOs''kGWJLo2)G5n?,2VT^JCgF#aT'f6u^1%)J$CO>nAiZA.qhUX[m_hZ-"Fb&5XgDqGT"$eO*pcGfo%U,*6c!\&oaflDPkcfE2lc!a:QKEIf7D&-sn"Djr+?`csfo$lDED_Z`opMjV\k"`"!)d"i=Q9_+._qBc;.WO4"I![6lP?o"oQ1T]'.=KYfIXl(pY\TjeE)ihSc([tfW3!j$:F(CeiL>cmJ\^Z,KT*WNObUD&QPp27a!F.`Xb3V?ng"N'FmCY9r`osAb%?#ZmX@i3+V<Y`c@$Ef#/3TGT5O4]Jc\n\^-)[EudXanopm!t'lM=.K_=$=M@K*YB/!_m;Kkp^#JU6F'\,cNn+Vj\icL9M\3MWj!9J0&k)#k%]P6T];])TuG`3T=RTJm8cg=rW*?mXkQNIdm'X[a)/Gabn)rNE$cY>f,iU0QX:[;+J#gB]"sLR+Iu;h7ZnKmulG=(!27aeT<.gC*paISl_E3"+q%2Ge1KL?d0IgA[#1A&!dg#9>8@(!EcO%8:m(8Hh,bBBisJ6`ShESpA'<Te9RVP2:W,m9ak$m0*+32>5pf?[QV-2E:-eIg=Y;hF%JlHR8hb&Dj9@_1r@#$^0kRGD+r;b"PVEX"@?;M(M"*lpA]PWYgR:X`*OI<@]\Kpjk"YRJ-uE1WgA''n)_e:R0ENJM`?W*`<^=&B.t(@O"Wh+h?f;)`m(0M`A!Yd:QH1^KWnO$E%5]cp'GIRHMh5Q^.9hB?P"ipt;E.*Vr0.5/]@KY2&Z&-[<h1>B:\UlWd1'aQm*R=j#7+hRO(N^-RsjqN_RR=J8@FG%+@gYh,>\JQSh8"7'k8NC+VAJ8.:W4bNK&FdF1:Vha;$=:Z5&as<S'%qqT03M1PLGX0\6@Y*r-M6hhLRl255DOd@e<%.&@@\.O);r29)2L;(q:Ad"Nm'#C"hEf&3)\`X_LQqqb1Ofu"It7Y@@&N7-C7Gb,Yh=Zbs3>iqnJEBa1jh6T'0!:_HGn8dTUl2r0c[qIl;ij^K'i'WOir%fABI%Y/,`1BiP:A+2nn"fVH:4oVDT3<47JF#&uqkRMHMX(T2.*_ALUYLc*KA35.<PsE'9F8`CJk]+5WH#c#8Q?W^^a?eK[+uJ0#qBeKILo84dc]a6E<&d^%\QGP,[O^<n/cQ@Y@uL?FSmU@kjfJKEt#qaa0W[hWsb*n*Qq;2%CX)6tP;Nsj:Ip,&N<SSt?0o.h&6g$j*SBPm&b?Ofu'!'G:A^Q&"5U=%1L3<&AfggZ*\/t[E<!W1CObM\E#U_aC)ZNQ.q>2)61U]/<$=nu*+_6t%1fT'Nf_GW4>K#p<=Ym9p&cu*Tq489@c]2<[M/Bsq=Su$1_HTJgZR%f*:A7'+ENr+f(??t=PmB)7Ente:EW;nZR-:d-R52_ZCVA6kMK:5j;aE&!]:$_b4I2\Chp?Eu6nd[CRo>p`G"SK9jl`D9a<ToOV6([>u6Ft-ZQcbqj'E)YCcLL3`$=0klKHk?0X8ILg\+6o/FI=EcLeXjH.E*/<>,7Vcgj%.qJ5pg.lIo>.-8KCdXc);1#2!o.[<JolJ#fl&6MJU%6e6g.qQSMs>kp&GU*^"*C#M'R^&9AI>B9C05Z$/H^QuMhjW`/b/REOtgS?V"_i($G^7YL.a2=8%iU$Sm[NjW~>endstream
+q 0.835 0.863 0.902 RG 1 w 42 35 m 570 35 l S Q
+BT /F2 11.5 Tf 0.063 0.094 0.157 rg 1 0 0 1 48 729.5 Tm (Citi | Senior Software Engineer) Tj ET
+BT /F1 9 Tf 0.278 0.329 0.404 rg 1 0 0 1 48 714 Tm (August 2022 - March 2023 | Canada | Contract) Tj ET
+BT /F1 9 Tf 0.063 0.094 0.157 rg 1 0 0 1 48 695 Tm (\225) Tj ET
+BT /F1 10 Tf 0.063 0.094 0.157 rg 1 0 0 1 60 695 Tm (Rebuilt enterprise dashboards and multi-step approval flows in React and Redux, improving efficiency by 25%.) Tj ET
+BT /F1 9 Tf 0.063 0.094 0.157 rg 1 0 0 1 48 676.2 Tm (\225) Tj ET
+BT /F1 10 Tf 0.063 0.094 0.157 rg 1 0 0 1 60 676.2 Tm (Reduced bugs through structured unit and integration testing.) Tj ET
+BT /F1 9 Tf 0.063 0.094 0.157 rg 1 0 0 1 48 657.4 Tm (\225) Tj ET
+BT /F1 10 Tf 0.063 0.094 0.157 rg 1 0 0 1 60 657.4 Tm (Integrated backend APIs into reusable front-end components and built a PostgreSQL report caching layer.) Tj ET
+BT /F2 11.5 Tf 0.063 0.094 0.157 rg 1 0 0 1 48 624.1 Tm (TELUS | Frontend and Full Stack Developer) Tj ET
+BT /F1 9 Tf 0.278 0.329 0.404 rg 1 0 0 1 48 608.6 Tm (May 2021 - August 2022 | Canada) Tj ET
+BT /F1 9 Tf 0.063 0.094 0.157 rg 1 0 0 1 48 589.6 Tm (\225) Tj ET
+BT /F1 10 Tf 0.063 0.094 0.157 rg 1 0 0 1 60 589.6 Tm (Built micro-frontend React/Next.js modules for internal provisioning workflows.) Tj ET
+BT /F1 9 Tf 0.063 0.094 0.157 rg 1 0 0 1 48 570.8 Tm (\225) Tj ET
+BT /F1 10 Tf 0.063 0.094 0.157 rg 1 0 0 1 60 570.8 Tm (Developed Node.js/MongoDB services for automation tooling and real-time dashboards.) Tj ET
+BT /F1 9 Tf 0.063 0.094 0.157 rg 1 0 0 1 48 552 Tm (\225) Tj ET
+BT /F1 10 Tf 0.063 0.094 0.157 rg 1 0 0 1 60 552 Tm (Implemented IaC using Terraform and Ansible for environment provisioning.) Tj ET
+BT /F1 9 Tf 0.063 0.094 0.157 rg 1 0 0 1 48 533.2 Tm (\225) Tj ET
+BT /F1 10 Tf 0.063 0.094 0.157 rg 1 0 0 1 60 533.2 Tm (Delivered mobile-optimized, accessible interfaces.) Tj ET
+BT /F2 11.5 Tf 0.063 0.094 0.157 rg 1 0 0 1 48 499.9 Tm (FactSet | Software Engineer II) Tj ET
+BT /F1 9 Tf 0.278 0.329 0.404 rg 1 0 0 1 48 484.4 Tm (November 2020 - May 2021 | India) Tj ET
+BT /F1 9 Tf 0.063 0.094 0.157 rg 1 0 0 1 48 465.4 Tm (\225) Tj ET
+BT /F1 10 Tf 0.063 0.094 0.157 rg 1 0 0 1 60 465.4 Tm (Modernized UI from AngularJS to Vue/Angular hybrids with improved navigation.) Tj ET
+BT /F1 9 Tf 0.063 0.094 0.157 rg 1 0 0 1 48 446.6 Tm (\225) Tj ET
+BT /F1 10 Tf 0.063 0.094 0.157 rg 1 0 0 1 60 446.6 Tm (Automated environment configuration with Ansible and AWS EC2 deployment pipelines.) Tj ET
+BT /F1 9 Tf 0.063 0.094 0.157 rg 1 0 0 1 48 427.8 Tm (\225) Tj ET
+BT /F1 10 Tf 0.063 0.094 0.157 rg 1 0 0 1 60 427.8 Tm (Improved accessibility and performance across global financial products.) Tj ET
+BT /F2 11.5 Tf 0.063 0.094 0.157 rg 1 0 0 1 48 394.5 Tm (Hughes Systique | Software Engineer) Tj ET
+BT /F1 9 Tf 0.278 0.329 0.404 rg 1 0 0 1 48 379 Tm (June 2019 - November 2020 | India) Tj ET
+BT /F1 9 Tf 0.063 0.094 0.157 rg 1 0 0 1 48 360 Tm (\225) Tj ET
+BT /F1 10 Tf 0.063 0.094 0.157 rg 1 0 0 1 60 360 Tm (Delivered React/Angular interfaces for workflow visualization and automation.) Tj ET
+BT /F1 9 Tf 0.063 0.094 0.157 rg 1 0 0 1 48 341.2 Tm (\225) Tj ET
+BT /F1 10 Tf 0.063 0.094 0.157 rg 1 0 0 1 60 341.2 Tm (Built backend APIs using Node.js and Loopback, integrating MongoDB for analytics.) Tj ET
+BT /F1 9 Tf 0.063 0.094 0.157 rg 1 0 0 1 48 322.4 Tm (\225) Tj ET
+BT /F1 10 Tf 0.063 0.094 0.157 rg 1 0 0 1 60 322.4 Tm (Improved cross-browser performance using Bootstrap and Angular Material.) Tj ET
+BT /F2 11.5 Tf 0.063 0.094 0.157 rg 1 0 0 1 48 289.1 Tm (Kellton Tech Solutions | Software Engineer) Tj ET
+BT /F1 9 Tf 0.278 0.329 0.404 rg 1 0 0 1 48 273.6 Tm (February 2017 - June 2019 | India) Tj ET
+BT /F1 9 Tf 0.063 0.094 0.157 rg 1 0 0 1 48 254.6 Tm (\225) Tj ET
+BT /F1 10 Tf 0.063 0.094 0.157 rg 1 0 0 1 60 254.6 Tm (Developed healthcare workflow modules using Vue/Angular with form-heavy UI flows.) Tj ET
+BT /F1 9 Tf 0.063 0.094 0.157 rg 1 0 0 1 48 235.8 Tm (\225) Tj ET
+BT /F1 10 Tf 0.063 0.094 0.157 rg 1 0 0 1 60 235.8 Tm (Managed AWS EC2 deployments with Nginx tuning for high-performance delivery.) Tj ET
+BT /F1 9 Tf 0.063 0.094 0.157 rg 1 0 0 1 48 217 Tm (\225) Tj ET
+BT /F1 10 Tf 0.063 0.094 0.157 rg 1 0 0 1 60 217 Tm (Collaborated in Agile processes including sprints and retrospectives.) Tj ET
+BT /F2 10 Tf 0.078 0.349 0.635 rg 1 0 0 1 48 183.2 Tm (SELECTED PROJECT) Tj ET
+BT /F2 10.5 Tf 0.063 0.094 0.157 rg 1 0 0 1 48 151.7 Tm (Interactive career map) Tj ET
+BT /F1 10.5 Tf 0.063 0.094 0.157 rg 1 0 0 1 159.468 151.7 Tm ( | ) Tj ET
+BT /F1 10.5 Tf 0.063 0.094 0.157 rg 1 0 0 1 168.036 151.7 Tm (yashwanth-vandanapu.dev) Tj ET
+BT /F1 10.5 Tf 0.063 0.094 0.157 rg 1 0 0 1 48 137.2 Tm (Built a Next.js portfolio that draws an interactive SVG transit map from the same career data used to generate ) Tj ET
+BT /F1 10.5 Tf 0.063 0.094 0.157 rg 1 0 0 1 48 122.7 Tm (this resume. The map supports keyboard navigation, pinch zoom and reduced motion. A list view keeps the ) Tj ET
+BT /F1 10.5 Tf 0.063 0.094 0.157 rg 1 0 0 1 48 108.2 Tm (content accessible without JavaScript.) Tj ET
+BT /F1 8 Tf 0.278 0.329 0.404 rg 1 0 0 1 42 22 Tm (Yashwanth Kumar Vandanapu) Tj ET
+BT /F1 8 Tf 0.278 0.329 0.404 rg 1 0 0 1 544.648 22 Tm (Page 2) Tj ET
+endstream
 endobj
 13 0 obj
-<<
-/Filter [ /ASCII85Decode /FlateDecode ] /Length 1884
->>
-stream
-Gau0D?$"^Z'Re<2\1]q-h$M)n@&?_QO:=oldm2XC7pue#es9QD,,*I-^K:C?Usio!2G@^DWFJN_hK."+=*DC!+/f#qaoF%1d(OV<EFH*Ra1$Fugqe5Tp@ZW:]tbZ`@"gbQmg!50ChM+9i8N!<%_`<W!#Yofg\d5Or2ea(1`Hn*?G2E]p-[_Y_")Ft4N6l.DrA2L'=5KRdGT3CCluR05GVCG&['](X"tsY,N1B9,hKfKi\N.b0RN4>%"-stq-gW+Sg5$*f<9A$>o8gRfiD4MH@9lWUFOS2c>PlUB8[_=I@Lchi8\d"24P-E+5o;?s1TR>9ZFEd(e0#"(6dG3phK8f&"'Sf*CK&&IE\icU0T.m`ors)/19Y84n"0q0o#s`60^EE&I.IpBX4#@-/i2B^moEl,g=5"4V:7obS.uFQ*3IN#Qk`H_.^g)$Oiq.Qs6:%l9lEq>T4K$?qOt:2ZN:Ye-N%1M>9SZ,tXmBU$3"k.l\k-%K\DMeW?k]$-L.[&6?h+0.gWmn%]$2C6g?B>Z$n^<`"UWNg>:<\,`TQaE4FaVbf2TP35_Z8.)Cs4;GXk/k>!aCC`8QcPOAPo*XLad++"BN:LWib:U6?DcRN[F8SfYmJA8g1Y*.t@B#Fle633MXJ&Hg7nQF%XuWQB@$la<'#atY714gCZi_?P-_b9P,;SISoS"L1iVg]j?O;fn(M&q3=@oThNqm01Z<V>o[,S:KQb^9_<$LT)_]:APKiAVGBPj,/ad1(m6$ggr62m35(GsYG(B:d.NM*o83lOjm0L!"@)k)Z^YWdD/mfgh:.!/(i7Ze2'F'l#.4qBpb#"Ng9epLhjKOl]tU9glk;[KQfUX.*Z>X0WFS^IR?f[`a48rfVsKi_[<)GZoXr)0Q%'sBnf4AkW,AB$;:0h(HbWSiWC\qG[X%?'KoLfP_#741K<+u$DT.7lUYAc#3$>sLRM1g8,oP\-dq`\8P\d"R%^TMcC2,:c%jH,3*A@U,.9(fG$J]],hp&74fW[!%Fo1T/A4iK"HSPKCWJ7pZ&(`+EIGZR$ZIb-FYZX<mT]>?f;]CWnuJiO!3;MWH6Hqh@L&:/(E+OLR]V7)#:'%DkV0]Cc8.DjQW\*Bl1tXt#4EAXmR=;V#Y72Z:ua8KboC3XBE6fHS.5/CCkfQ,&m#/8On,*6'3>@[a3(>EpSZ.12-E':@\K:M"`EIS#4K!?ne6WGRJ14i+(Un-Gf)p/i#jUge$B'#sGjX1BE7]kSF=Dnh:(h;C8DX_b_jJ`3Z,5L\>[1ABV_:#,*KjuC<>AHQN;>';L)k1`D6Rj0I,AK,B=XNJI"<L(S3,)la_NWn&\2+cK1WcS^=4*PAWWYbA)<1B.1^RE"h#H5nL7!g:LDI0m+c'%ik@sb',Tj;ROMqSoFf,L5\BVgkQ98V+!QHR"`Wo,L`:cKqg]XG;,^+&aqM2H'bKE!8R];95AYUC8$02ckRC/YebZ"ikmq[KoU9p\`kBtV[SUY^1JCS<W33O82QO+D)+_in7o-7^b'C'M_9fR8f2/]&(V_0)5aBo9%U7sEm_`hZH\$2p8teRgp2[\#kMEoo7->-hbqfe;<ol9<sGEV-pXd4u>K8sZ3_`o4m^QnYmV'VOtUC+aR)Wac]2J[b.2mO"o"D<<ZQ(dgqGr10*4LqMW_o(E;H<d,C6U$Ee^RU)VjDJ8(Xc"o-RhSJ#mGVsr;hb<GK<O=PAo)=OP]1q;MP:MbkO^93S:C+@q$SY$mn[>H2H!`4g'8\2Gb'`BhMnqKrM,^"29C)+UV0Q&5#i)*p%:2Zd>nbQ[m]/e3>X!?jW86Wg2)-_l]3eo%c@f!ZDZpq'[*b[2]!>`AN#S0\+I*#Qrf"T3>)b0!(1N$SPqBDsVQ("m8[bD+:,e^A$RO>&C]~>endstream
+<< /Title (Yashwanth Kumar Vandanapu - Frontend Engineering) /Author (Yashwanth Kumar Vandanapu) >>
 endobj
 xref
 0 14
 0000000000 65535 f 
-0000000061 00000 n 
-0000000102 00000 n 
-0000000209 00000 n 
-0000000321 00000 n 
-0000000499 00000 n 
-0000000667 00000 n 
-0000000852 00000 n 
-0000001077 00000 n 
-0000001272 00000 n 
-0000001341 00000 n 
-0000001669 00000 n 
-0000001735 00000 n 
-0000004163 00000 n 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000121 00000 n 
+0000000218 00000 n 
+0000000320 00000 n 
+0000000485 00000 n 
+0000000639 00000 n 
+0000000797 00000 n 
+0000000945 00000 n 
+0000001115 00000 n 
+0000006807 00000 n 
+0000006965 00000 n 
+0000012274 00000 n 
 trailer
-<<
-/ID 
-[<10bb31123d14ea218711be8010033d73><10bb31123d14ea218711be8010033d73>]
-% ReportLab generated PDF document -- digest (opensource)
-
-/Info 10 0 R
-/Root 9 0 R
-/Size 14
->>
+<< /Size 14 /Root 1 0 R /Info 13 0 R >>
 startxref
-6139
+12390
 %%EOF

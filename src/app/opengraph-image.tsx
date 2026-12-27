@@ -1,3 +1,4 @@
+import { profile } from "@/data/profile";
 import { ImageResponse } from "next/og";
 import { lanes, projectList, stations, yearsOfExperience } from "@/lib/transit";
 
@@ -14,7 +15,7 @@ export default function Image() {
     <div style={{ width: "100%", height: "100%", display: "flex", flexDirection: "column", justifyContent: "space-between", background: "#f4f4f1", color: "#15171a", padding: "64px 72px" }}>
       <div style={{ display: "flex", flexDirection: "column" }}>
         <div style={{ fontSize: 64, fontWeight: 800, letterSpacing: -2, lineHeight: 1 }}>Yashwanth Kumar Vandanapu</div>
-        <div style={{ marginTop: 18, fontSize: 30, color: "#4a4f57" }}>{`Senior Software Engineer · ${yearsOfExperience()}+ years · Toronto`}</div>
+        <div style={{ marginTop: 18, fontSize: 30, color: "#4a4f57" }}>{`${profile.headline} · ${yearsOfExperience()}+ years · Canada`}</div>
       </div>
       <div style={{ display: "flex", flexDirection: "column", gap: 10, position: "relative" }}>
         {lanes.filter(l => shown.includes(l.id)).map(l => (
